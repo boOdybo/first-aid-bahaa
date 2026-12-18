@@ -1,0 +1,187 @@
+QUALITY ASSURANCE  |  FIRST AID  |  14 December 2026
+
+Delivered
+---------
+30 English slides, a title and introduction followed by four cases. Each slide
+has an objective and presenter notes. The deck includes editable diagrams,
+shared-element motion, staggered entrances and exits, six illustrative scenarios,
+two practice timers and a visual pacing exercise. No external libraries, fonts,
+photos or video are included. References are text and are never auto-fetched.
+
+Checks performed on Windows in headless Chrome 158
+--------------------------------------------------
+PASS  30 sequential slides and the closing sentence. The original source
+      fields joined in order match the supplied English text after newline
+      normalisation. Teaching text is condensed and includes identified
+      qualifications. This comparison does not establish clinical validity.
+PASS  All 30 slides checked at 1440x810, 1366x768, 1024x768, 844x390,
+      390x844, 360x640 and 768x1024. No page scroll, overlap between main
+      content and visual columns, or out-of-bounds main blocks detected.
+      Long notes, the index and the media report intentionally scroll.
+PASS  Previous and next, arrow keys, Home, End, case shortcuts, index,
+      current progress segment and number, focus steps, full screen toggle,
+      ABCDE jump, rapid input and all 29 forward animated transitions.
+PASS  Notes and source panels on 30 slides. Separate presenter window
+      synchronised with navigation. All six quizzes tested for incorrect
+      and correct choices, reset, source and return.
+PASS  Countdown start, pause and reset on both timers. Rhythm start and stop.
+PASS  38 unique frame IDs and all exact filenames matched to the request.
+      Empty folders showed 38 placeholders. Multiple-media tab checked.
+PASS  In an isolated test copy, added a JPEG and MP4, then replaced both
+      under the same names and rescanned. New URLs, decoded image dimensions
+      (280x175 to 3840x2400) and video durations (5.76 s to 5.40 s) changed.
+      Native playback advanced on both clips. Frame rectangles stayed
+      unchanged. Enlargement and availability after reload were checked.
+      A further scan detected all 38 slots populated with test files.
+PASS  Local server with non-local requests blocked. No external requests or
+      JavaScript errors recorded during the browser run. Windows launcher
+      checked against the extracted archive with automatic tab opening disabled.
+
+Missing media at delivery
+-------------------------
+All 38 files are intentionally absent. The folder names and filenames follow.
+The on-disk manifest records delivery status. Live status updates in memory.
+
+media/images/  |  28 JPEG images
+  S01_COVER_RESPONDER.jpg   (1:1)
+  S05_SCENE_SAFETY.jpg   (4:3)
+  S07_AIRWAY_HEAD_TILT.jpg   (4:3)
+  S07_AIRWAY_JAW_THRUST.jpg   (4:3)
+  S09_CAROTID_PULSE.jpg   (4:3)
+  S10_EXPOSURE_BODY_CHECK.jpg   (4:3)
+  S11_RECOVERY_POSITION.jpg   (4:3)
+  S12_COLLAPSE_SCENARIO.jpg   (4:3)
+  S13_CPR_HAND_PLACEMENT.jpg   (4:3)
+  S14_AED_PADS.jpg   (4:3)
+  S15_CHILD_INFANT_CPR.jpg   (4:3)
+  S16_CHOKING_SIGNS.jpg   (4:3)
+  S17_HEIMLICH_POSITION.jpg   (4:3)
+  S20_BLEEDING_TYPES.jpg   (4:3)
+  S21_NOSEBLEED_POSITION.jpg   (4:3)
+  S21_SHOCK_SIGNS.jpg   (4:3)
+  S22_BURN_DEGREES.jpg   (4:3)
+  S23_FORBIDDEN_REMEDIES.jpg   (4:3)
+  S24_CHEMICAL_ELECTRICAL_BURNS.jpg   (4:3)
+  S25_FRACTURE_DISLOCATION_SPRain.jpg   (4:3)
+  S26_SPINAL_INJURY.jpg   (4:3)
+  S27_BLOOD_SUGAR_SIGNS.jpg   (4:3)
+  S28_SEIZURE_FIRST_AID.jpg   (4:3)
+  S29_HEART_ATTACK_SIGNS.jpg   (4:3)
+  S29_STROKE_FAST.jpg   (4:3)
+  S30_ANAPHYLAXIS.jpg   (4:3)
+  S30_HEAT_EMERGENCIES.jpg   (4:3)
+  S30_POISONING.jpg   (4:3)
+
+media/videos/  |  10 MP4 videos
+  S02_STREET_COLLAPSE.mp4   (16:9)
+  S07_AIRWAY_MANEUVER.mp4   (16:9)
+  S11_RECOVERY_POSITION.mp4   (16:9)
+  S13_ADULT_CPR.mp4   (16:9)
+  S14_AED_DEMONSTRATION.mp4   (16:9)
+  S15_CHILD_INFANT_CPR.mp4   (16:9)
+  S17_HEIMLICH_MANEUVER.mp4   (16:9)
+  S18_INFANT_CHOKING.mp4   (16:9)
+  S20_BLEEDING_CONTROL.mp4   (16:9)
+  S23_BURN_FIRST_AID.mp4   (16:9)
+
+Limits
+------
+Testing used Chrome on Windows and emulated viewport sizes. Physical touch
+devices, an actual dual-display projector, other browsers and macOS/Linux
+launchers were not tested. The .sh launcher is included. Python 3.8+ must
+already be available. Browser pop-up and full screen permissions may apply.
+Actual user media still needs a rehearsal. Playback depends on browser codecs.
+A media probe exceeding 12 seconds can show unreadable. Copy locally and retry.
+No instructor or independent medical approval is implied.
+
+SOURCE VERIFICATION REQUIRED
+----------------------------
+Consult Clinical_review.txt for the accompanying references and use Source on
+the relevant slide for the exact original wording. Resolve before teaching.
+
+01   FIRST AID: YOU ARE THE FIRST RESPONDER
+Confirm the presenter’s preferred name and academic title before delivery.
+
+02   Why are we here?
+The 4-6 minutes claim is too precise as a threshold for brain injury. The 10-15 minutes ambulance estimate for Egypt and the 80% home-arrest claim lack a dated, local denominator. Keep them out of teaching until verified. Begin emergency action immediately.
+
+04   The five golden rules
+The reassurance quotation lacks a closing mark. Call 123 early, use a speakerphone or delegate, and start lifesaving care without delay.
+
+05   Scene safety
+Treat the 10 seconds as a teaching exercise, never a required wait. Use gloves or a suitable barrier. A makeshift bag may leak.
+
+06   The ABCDE primary survey
+ABCDE is a structured survey. Address immediate threats as found. Do not complete a survey before starting CPR or controlling catastrophic bleeding.
+
+07   Airway
+“Jaw Thrust only” could prevent opening the airway if the first attempt fails. This is a trained technique. Avoid unnecessary neck movement. The airway takes priority. Remove only a visible, reachable obstruction.
+
+08   Breathing
+“Exactly 10 seconds” becomes up to 10 seconds. Gasping in an unresponsive person counts as abnormal breathing. The adult resting rate is background information.
+
+09   Circulation
+A lay rescuer should never delay CPR to feel for a carotid pulse. The 10-second maximum is for healthcare professionals. Avoid absolute claims ranking threats by speed.
+
+10   Disability and exposure
+AVPU describes observed responsiveness. Do not pinch a classmate or patient. Leave painful stimuli and formal pupil examination to trained clinicians. Keep the person comfortably warm unless overheating is the problem.
+
+11   The recovery position
+Use the recovery position only for normal breathing without suspected trauma. Monitor continuously and reassess immediately for changes. The supplied every-minute check is a reminder.
+
+12   Adult basic life support
+Call promptly when a person is unresponsive. Delegate the call and AED retrieval while checking breathing. Assume arrest if breathing is absent or abnormal.
+
+13   Adult chest compressions
+Use the adult depth of 5-6 cm. Reserve the one-third depth guide for children and infants. The musical reference is a memory aid only.
+
+14   Rescue breaths and the AED
+Hands-only CPR can help after adult collapse. It cannot guarantee survival. AED prompts vary. Clear everyone for analysis and shock and restart CPR when prompted.
+
+15   CPR for children and infants
+AHA/AAP 2025 replaces infant two-finger CPR with the heel of one hand or two encircling thumbs. Use one or two hands for a child aged about 1 year to puberty. The original 1 to 8 years is not the current BLS boundary. The 15:2 ratio applies to two trained rescuers providing paediatric CPR.
+
+16   Mild or severe choking?
+Judge the cough and ability to speak or breathe. Colour change may be late or difficult to see. Do not wait for it.
+
+17   The Heimlich manoeuvre
+AHA 2025 begins severe adult choking care with up to 5 back blows, then up to 5 abdominal thrusts. Stop when relieved. Use chest thrusts for late pregnancy or when the abdomen cannot be encircled. The chair example needs separate instructor approval. Do not practise thrusts on participants.
+
+18   Infant choking
+AHA/AAP 2025 recommends the heel of one hand for infant chest thrusts. The original two-finger technique and term “compressions” need revision for responsive choking. Use CPR if unresponsive.
+
+19   Manikin practice
+A 20-minute block fits at most ten uninterrupted two-minute turns per manikin before feedback. Plan parallel stations and allow time for changeovers.
+
+20   Bleeding and direct pressure
+“50 Minutes1.” appears to merge the session length with a list marker. For severe bleeding call now and maintain firm pressure. The original 10 minutes is never a reason to wait or stop. Avoid routine elevation as a substitute. Confirm local teaching on tourniquets and wound packing for uncontrolled bleeding.
+
+21   Nosebleed and shock
+“1232.” appears to merge 123 with a list number. The Egyptian ambulance number is 123. NHS advice escalates bleeding that persists after 10-15 minutes of pressure, earlier than the source’s 20 minutes. Only consider raising legs if no trauma, pain or breathing distress.
+
+22   Burns by depth
+Pain varies with depth. Avoid ranking burns by pain. A deep burn can be painless. Do not apply moisturiser during immediate cooling.
+
+23   First aid for thermal burns
+The source gives 10-20 minutes. The teaching slide uses 20 minutes of cool running water for a thermal burn. Avoid ice and keep unburned areas warm. Do not wrap a limb tightly in plastic or cover the face with plastic.
+
+24   Chemical and electrical burns
+Chemical exposure may require longer irrigation than 20 minutes. NHS guidance advises about one hour for typical chemical burns. Protect the rescuer, brush away dry powder first and follow substance-specific directions. Disconnect electricity only if safe.
+
+25   Fractures, dislocations and sprains
+Keep the injury supported in the position found. Limit splinting to trained providers when needed. Avoid manipulation and pressure on exposed bone. A sprain can include a ligament tear.
+
+26   Sprains and spinal injury
+The RICE timings are from the course. Use a wrapped cold pack. Suspected spinal injury requires minimal movement, with exceptions for danger, airway management or CPR.
+
+27   Fainting and blood sugar
+Fainting involves a temporary fall in brain blood flow. Check breathing immediately. Never wait one minute to respond to abnormal breathing. A cup, spoon and sugar cube vary in size. Use a labelled 15-20 g portion only when swallowing is safe. Severe symptoms or failure to improve need urgent help. The supplied “2. Blood Sugar” is a list marker.
+
+28   Seizures
+Check breathing after the seizure. Use the recovery position only if appropriate. Seek emergency help for breathing or waking difficulties as well as the listed triggers.
+
+29   Heart attack and stroke
+Do not generalise the aspirin instruction. Use only the person’s own clinician-directed plan with dispatcher guidance if alert and safe to swallow. Never give aspirin for suspected stroke. Chest pain can be absent in anyone.
+
+30   Allergy, heat illness and poisoning
+Heat stroke can occur with heavy sweating. Altered mental status is a major warning sign. Call and cool immediately. Give nothing by mouth in heat stroke. Help with epinephrine promptly for anaphylaxis. Avoid standing or walking. Never enter a gas-filled area. Confirm any local poison centre contacts before adding a number.

@@ -1,0 +1,22 @@
+S01_COVER_RESPONDER.jpg | Local generated asset (img_01_hero_first_responder) | Original project asset
+S05_SCENE_SAFETY.jpg | Local generated asset (img_04_scene_safety_hazards) | Original project asset
+S07_AIRWAY_HEAD_TILT.jpg | Local generated asset (img_05_airway_maneuvers left) | Original project asset
+S07_AIRWAY_JAW_THRUST.jpg | Local generated asset (img_05_airway_maneuvers right) | Original project asset
+S12_COLLAPSE_SCENARIO.jpg | Local generated asset (img_02_street_collapse_scene) | Original project asset
+S09_CAROTID_PULSE.jpg | Wikimedia Commons — File:Carotidian pulse and recovery position.jpg | Public domain
+S10_EXPOSURE_BODY_CHECK.jpg | Wikimedia Commons — File:CPR training-02.jpg | CC BY-SA 2.0 fr
+S11_RECOVERY_POSITION.jpg | Wikimedia Commons — File:PLS a deux matrice.png | CC BY-SA 4.0
+S13_CPR_HAND_PLACEMENT.jpg | Wikimedia Commons — File:CPR Adult Chest Compression Sternum.png | CC BY-SA 4.0
+S14_AED_PADS.jpg | Wikimedia Commons — File:Automated External Defibrillator.png | CC BY-SA 4.0
+S16_CHOKING_SIGNS.jpg | Wikimedia Commons — File:Abdominal thrusts, point of applying.jpg | Public domain
+S17_HEIMLICH_POSITION.jpg | Wikimedia Commons — File:Heimlich Adult & Child.png | CC BY-SA 4.0
+S22_BURN_DEGREES.jpg | Wikimedia Commons — File:Burns.png | CC BY-SA 4.0
+S25_FRACTURE_DISLOCATION_SPRain.jpg | Wikimedia Commons — File:Ankle sprain (without title) -- Smart-Servier.jpg | CC BY-SA 3.0
+S26_SPINAL_INJURY.jpg | Wikimedia Commons — File:Cervical-collar-application.png | CC0
+S27_BLOOD_SUGAR_SIGNS.jpg | Wikimedia Commons — File:Blausen 0299 Diabetes BloodGlucoseMeter.png | CC BY 3.0
+S29_HEART_ATTACK_SIGNS.jpg | Wikimedia Commons — File:Heart Attack Chest Pain.png | CC BY-SA 4.0
+S29_STROKE_FAST.jpg | Wikimedia Commons — File:Blausen 0836 Stroke.png | CC BY 3.0
+S30_ANAPHYLAXIS.jpg | Wikimedia Commons — File:Blausen 0018 Anaphylaxis.png | CC BY 3.0
+S30_HEAT_EMERGENCIES.jpg | Wikimedia Commons — File:Heat stroke treatment, Baton Rouge, 2016 Louisiana floods.jpg | CC BY 2.0
+S30_POISONING.jpg | Wikimedia Commons — File:Standard First Aid Kit and Essential Emergency Medical Supplies 02.jpg | CC0
+S15_CHILD_INFANT_CPR.jpg | Wikimedia Commons — CPR Child Chest Compression.png + CPR Infant Chest Compression.png | CC BY-SA 4.0

@@ -1,0 +1,1185 @@
+{
+  "title": "FIRST AID: YOU ARE THE FIRST RESPONDER",
+  "presenter": "Dr Dina Abdelnaby",
+  "role": "Assistant Lecturer, Family Medicine",
+  "sections": [
+    {
+      "start": 1,
+      "label": "Intro",
+      "title": "Introduction",
+      "accent": "#54e4ef"
+    },
+    {
+      "start": 5,
+      "label": "Case 01",
+      "title": "Scene assessment and primary survey",
+      "accent": "#40ddcd"
+    },
+    {
+      "start": 12,
+      "label": "Case 02",
+      "title": "CPR and choking",
+      "accent": "#ff7979"
+    },
+    {
+      "start": 20,
+      "label": "Case 03",
+      "title": "Injuries",
+      "accent": "#ffab65"
+    },
+    {
+      "start": 27,
+      "label": "Case 04",
+      "title": "Medical emergencies",
+      "accent": "#bda9ff"
+    }
+  ],
+  "slides": [
+    {
+      "number": 1,
+      "title": "FIRST AID: YOU ARE THE FIRST RESPONDER",
+      "objective": "Recognise the role of a bystander before the ambulance arrives.",
+      "layout": "cover",
+      "intro": "",
+      "items": [],
+      "alert": "",
+      "notes": [
+        "Ask who has ever been first to arrive at an emergency. Introduce the session as practice for bystanders in Egypt.",
+        "Point to the helper checking for a response. Invite a volunteer to say exactly what they would ask."
+      ],
+      "review": "Confirm the presenter’s preferred name and academic title before delivery.",
+      "references": [
+        "Egyptian emergency directory, ambulance service https://kfs.gov.eg/index.php/directory"
+      ],
+      "source": ""
+    },
+    {
+      "number": 2,
+      "title": "Why are we here?",
+      "objective": "Choose the first safe action at a sudden collapse.",
+      "layout": "opening",
+      "intro": "",
+      "items": [],
+      "alert": "Time matters. Brain injury can begin within minutes without oxygen.",
+      "notes": [
+        "Pause at the street scene before reading the question. Ask learners to name one hazard and choose a caller.",
+        "Explain that the brain needs oxygen continuously. There is no safe waiting period."
+      ],
+      "review": "The 4-6 minutes claim is too precise as a threshold for brain injury. The 10-15 minutes ambulance estimate for Egypt and the 80% home-arrest claim lack a dated, local denominator. Keep them out of teaching until verified. Begin emergency action immediately.",
+      "references": [
+        "Egyptian emergency directory, ambulance service https://kfs.gov.eg/index.php/directory",
+        "AHA 2025, adult basic life support https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support"
+      ],
+      "source": "INTRODUCTION: \nWhy Are We Here\n\"Imagine you are walking in the street, and someone suddenly collapses in front of you. What will you do? Will you just watch? Will you film? Or will you save him?\nToday, you are not students. You are First Responders.\n And every case today is a case YOU have to close. \nThe brain starts to die after 4-6 minutes without oxygen\nThe ambulance in Egypt may take 10-15 minutes to arrive\nThose 10 minutes are YOURS. You are the difference between life and death.80% of cardiac arrests happen at home. The person you save might be your father, your mother, your brother.\n",
+      "quiz": {
+        "story": "You are walking down the street when someone suddenly collapses in front of you.",
+        "question": "What will you do first?",
+        "choices": [
+          "Rush into the road",
+          "Check for danger",
+          "Wait for a crowd"
+        ],
+        "correct": 1,
+        "explanation": "An injured rescuer cannot help. Check safety, then check for a response. If unresponsive, call 123 and check breathing immediately."
+      }
+    },
+    {
+      "number": 3,
+      "title": "What is first aid?",
+      "objective": "Explain the three goals of first aid.",
+      "layout": "goals",
+      "intro": "First aid is the immediate, temporary help given to an injured or suddenly ill person until professional medical help arrives.",
+      "items": [
+        {
+          "key": "pulse",
+          "title": "Preserve life",
+          "text": "Recognise an immediate threat to breathing or circulation."
+        },
+        {
+          "key": "shield",
+          "title": "Prevent deterioration",
+          "text": "Protect the person from further harm while help is on the way."
+        },
+        {
+          "key": "heart",
+          "title": "Promote recovery",
+          "text": "Reassure the person and keep them comfortable."
+        }
+      ],
+      "alert": "",
+      "notes": [
+        "Use the kit to distinguish immediate help from definitive treatment. Which goal does keeping someone warm support?",
+        "Ask for a practical example of each goal."
+      ],
+      "review": "",
+      "references": [
+        "AHA and American Red Cross 2024, first aid https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines"
+      ],
+      "source": "What is First Aid?\nIt is the immediate and temporary help given to any injured or suddenly ill person, until professional medical help arrives. \nOur goal is NOT to treat, our goal is 3 things:\n1.\tPreserve life \n2.\tPrevent the condition from getting worse \n3.\tPromote recovery \n"
+    },
+    {
+      "number": 4,
+      "title": "The five golden rules",
+      "objective": "Apply the five rules before intervening.",
+      "layout": "rules",
+      "intro": "",
+      "items": [
+        {
+          "key": "01",
+          "title": "Your safety first",
+          "text": "If the scene is dangerous, stay back. An injured rescuer means two people need help."
+        },
+        {
+          "key": "02",
+          "title": "Call 123 early",
+          "text": "In Egypt, ask someone to call for an ambulance while you begin urgent care."
+        },
+        {
+          "key": "03",
+          "title": "Protect the spine",
+          "text": "Avoid moving anyone with a possible spinal injury unless safety or lifesaving care requires it."
+        },
+        {
+          "key": "04",
+          "title": "Nothing by mouth",
+          "text": "Never give food, drink or medicine to an unconscious person."
+        },
+        {
+          "key": "05",
+          "title": "Reassure the person",
+          "text": "“I am with you. The ambulance is coming.”"
+        }
+      ],
+      "alert": "",
+      "notes": [
+        "Ask pairs to practise one sentence of reassurance. Who would call the ambulance while you stay with the person?",
+        "Use a training phone. Never place a real call during the exercise."
+      ],
+      "review": "The reassurance quotation lacks a closing mark. Call 123 early, use a speakerphone or delegate, and start lifesaving care without delay.",
+      "references": [
+        "Egyptian emergency directory, ambulance service https://kfs.gov.eg/index.php/directory",
+        "AHA and American Red Cross 2024, first aid https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines"
+      ],
+      "source": "The 5 Golden Rules:\n1.\tYour safety first: If the scene is dangerous, do NOT enter. \n(An injured rescuer = two victims), not one.\n2.\tCall 123 early: Don't wait until it gets worse. \nCall first, then work. \n3.\tDo NOT move a victim with a suspected spinal injury unless his life is in danger.\n4.\tNever give food, drink, or medicine to an unconscious person.\n5.\tReassure the victim: Your words matter, \"I am with you, don't be afraid, the ambulance is coming.\n\n"
+    },
+    {
+      "number": 5,
+      "title": "Scene safety",
+      "objective": "Identify hazards, count casualties and choose a barrier.",
+      "layout": "steps",
+      "intro": "",
+      "items": [
+        {
+          "key": "01",
+          "title": "Look before approaching",
+          "text": "Scan for fire, smoke, electricity, passing cars or an unsafe crowd. Stay back if the scene is dangerous."
+        },
+        {
+          "key": "02",
+          "title": "Count the people who need help",
+          "text": "Who is most critical? Tell the dispatcher what happened and where you are."
+        },
+        {
+          "key": "03",
+          "title": "Protect yourself",
+          "text": "Wear gloves or use a barrier. Never touch someone else’s blood with bare hands."
+        }
+      ],
+      "alert": "In practice, spot as many hazards as you can in 10 seconds.",
+      "notes": [
+        "Ask the class to identify traffic and smoke before approaching. Count the people who may need help.",
+        "Have one learner explain how to report the location from a safe place."
+      ],
+      "review": "Treat the 10 seconds as a teaching exercise, never a required wait. Use gloves or a suitable barrier. A makeshift bag may leak.",
+      "references": [
+        "Resuscitation Council UK 2025, first aid https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/first-aid-guidelines",
+        "Red Cross, life-threatening bleeding https://www.redcross.org/take-a-class/resources/learn-first-aid/bleeding-life-threatening-external"
+      ],
+      "source": "\"CASE 01: Scene Assessment & Primary Survey \nFirst: Scene Safety\nBefore you approach, look around for 10 seconds:\nIs there fire? Smoke? Electricity? \nA car that might hit you? Crowd? \nHow many victims? Who is the most critical?\nDo you need gloves? If there is blood, wear gloves or a plastic bag. Never touch someone else's blood with bare hands.\n"
+    },
+    {
+      "number": 6,
+      "title": "The ABCDE primary survey",
+      "objective": "Identify each part of the primary survey.",
+      "layout": "abc",
+      "intro": "",
+      "items": [
+        {
+          "key": "A",
+          "title": "Airway",
+          "text": "Is the airway open?"
+        },
+        {
+          "key": "B",
+          "title": "Breathing",
+          "text": "Is the person breathing normally?"
+        },
+        {
+          "key": "C",
+          "title": "Circulation",
+          "text": "Is there severe bleeding or a sign of shock?"
+        },
+        {
+          "key": "D",
+          "title": "Disability",
+          "text": "How does the person respond?"
+        },
+        {
+          "key": "E",
+          "title": "Exposure",
+          "text": "Are there hidden injuries? Protect privacy."
+        }
+      ],
+      "alert": "Treat immediate threats as you find them. Never delay CPR to finish the survey.",
+      "notes": [
+        "Walk down the five letters, stopping at the first immediate threat. When would you stop the survey and start CPR?",
+        "Give one team member the call and another the AED."
+      ],
+      "review": "ABCDE is a structured survey. Address immediate threats as found. Do not complete a survey before starting CPR or controlling catastrophic bleeding.",
+      "references": [
+        "Resuscitation Council UK 2025, first aid https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/first-aid-guidelines",
+        "Resuscitation Council UK, ABCDE approach https://www.resus.org.uk/library/abcde-approach",
+        "AHA 2025, adult basic life support https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support"
+      ],
+      "source": "Second: Primary Survey ABCDE \nYou will use this in EVERY case\n"
+    },
+    {
+      "number": 7,
+      "title": "Airway",
+      "objective": "Identify an obstructed airway and describe how to open it.",
+      "layout": "survey",
+      "intro": "",
+      "items": [
+        {
+          "key": "01",
+          "title": "Recognise obstruction",
+          "text": "Snoring, gurgling or a blue colour may signal an obstructed airway."
+        },
+        {
+          "key": "02",
+          "title": "Head tilt and chin lift",
+          "text": "Without suspected trauma, gently tilt the forehead back. Lift the bony tip of the chin with two fingers."
+        },
+        {
+          "key": "03",
+          "title": "Possible neck injury",
+          "text": "Trained rescuers move the jaw forward from both sides with a jaw thrust. Opening the airway takes priority."
+        }
+      ],
+      "alert": "Remove only visible, reachable objects. Never sweep blindly with a finger.",
+      "notes": [
+        "Point out the forehead and the bony tip of the chin on a manikin. What changes if a neck injury is possible?",
+        "Only a trained instructor should demonstrate the jaw thrust. Practise on a manikin."
+      ],
+      "review": "“Jaw Thrust only” could prevent opening the airway if the first attempt fails. This is a trained technique. Avoid unnecessary neck movement. The airway takes priority. Remove only a visible, reachable obstruction.",
+      "references": [
+        "AHA 2025, adult basic life support https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support",
+        "Resuscitation Council UK 2025, first aid https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/first-aid-guidelines"
+      ],
+      "source": "A - Airway\nThis is the most important. If the airway is blocked, no oxygen will reach the body.\nSigns: Snoring sound, gurgling sound, blue colour.\nAction: Head-tilt, Chin-lift: One hand on the forehead, push gently back, one hand on the chin, lift up.\nIf you suspect a neck injury or car accident: Do NOT move the neck, do Jaw Thrust only: Push the jaw forward from both sides.\nIf there is something in the mouth: Roll him to the side and remove it, never put your finger blindly inside.\n",
+      "supplementary": true
+    },
+    {
+      "number": 8,
+      "title": "Breathing",
+      "objective": "Recognise absent or abnormal breathing within 10 seconds.",
+      "layout": "breath",
+      "intro": "An adult at rest usually takes 12–20 breaths per minute. If breathing is difficult, call 123 and help an alert person find a comfortable position, usually sitting up.",
+      "items": [
+        {
+          "key": "eye",
+          "title": "Look",
+          "text": "Watch the chest rise and fall."
+        },
+        {
+          "key": "sound",
+          "title": "Listen",
+          "text": "Listen for breath sounds."
+        },
+        {
+          "key": "wind",
+          "title": "Feel",
+          "text": "Feel for breath on your cheek."
+        }
+      ],
+      "alert": "Unresponsive and gasping or not breathing normally? Call 123 and start CPR immediately.",
+      "notes": [
+        "Ask learners to show where they would look and listen. Does an occasional gasp count as normal breathing?",
+        "Demonstrate a single check lasting no longer than ten seconds. Do not count a full minute."
+      ],
+      "review": "“Exactly 10 seconds” becomes up to 10 seconds. Gasping in an unresponsive person counts as abnormal breathing. The adult resting rate is background information.",
+      "references": [
+        "London Ambulance Service, breathing check https://www.londonambulance.nhs.uk/getting-involved/become-a-london-lifesaver/remember-these-steps-to-learn-how-to-save-a-life/",
+        "AHA 2025, adult basic life support https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support",
+        "Resuscitation Council UK, ABCDE approach https://www.resus.org.uk/library/abcde-approach"
+      ],
+      "source": "B – Breathing\nLook, Listen, Feel for exactly 10 seconds, no more. \nLook at the chest going up and down, listen for breath sounds, feel the breath on your cheek.\nNormal breathing: 12-20 breaths per minute for adults.\nIf breathing with difficulty: Let him sit in the position that is most comfortable for him, usually sitting up.\nIf not breathing or gasping: This is NOT normal breathing, this is cardiac arrest. \nStart CPR immediately.\n",
+      "supplementary": true
+    },
+    {
+      "number": 9,
+      "title": "Circulation",
+      "objective": "Identify severe bleeding and signs of shock without delaying CPR.",
+      "layout": "survey",
+      "intro": "",
+      "items": [
+        {
+          "key": "01",
+          "title": "Check for heavy bleeding",
+          "text": "Call 123. Wear gloves or use a barrier and apply firm direct pressure."
+        },
+        {
+          "key": "02",
+          "title": "Look for shock",
+          "text": "Look for pale, cold or sweaty skin, rapid breathing, dizziness and a fast, weak pulse."
+        },
+        {
+          "key": "03",
+          "title": "Who checks a pulse?",
+          "text": "A healthcare professional may check the carotid pulse for up to 10 seconds. Bystanders should use response and breathing."
+        }
+      ],
+      "alert": "Do not delay chest compressions for a pulse check.",
+      "notes": [
+        "Ask which signs would make you suspect shock. Have a learner select a barrier before practising direct pressure.",
+        "Explain that a bystander uses response and breathing to recognise cardiac arrest."
+      ],
+      "review": "A lay rescuer should never delay CPR to feel for a carotid pulse. The 10-second maximum is for healthcare professionals. Avoid absolute claims ranking threats by speed.",
+      "references": [
+        "AHA 2025, adult basic life support https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support",
+        "Red Cross, life-threatening bleeding https://www.redcross.org/take-a-class/resources/learn-first-aid/bleeding-life-threatening-external",
+        "AHA and American Red Cross 2024, first aid https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines"
+      ],
+      "source": "C – Circulation \nFeel the pulse from the neck - Carotid - for 10 seconds.\nSkin colour : Pale? Blue? Cold? Sweaty? Is there severe bleeding? Severe bleeding kills faster than anything. Stop it first before anything else. \nSigns of shock: Fast and weak pulse, fast breathing, cold and pale skin, sweating, dizziness.\n",
+      "supplementary": true
+    },
+    {
+      "number": 10,
+      "title": "Disability and exposure",
+      "objective": "Classify the observed response and protect privacy during a head-to-toe check.",
+      "layout": "avpu",
+      "intro": "Trained staff can check pupil size and reaction to light. Look for wounds, burns, swelling, fractures and deformity. Respect privacy and keep the person warm.",
+      "items": [
+        {
+          "key": "A",
+          "title": "Alert",
+          "text": "Awake and talking normally"
+        },
+        {
+          "key": "V",
+          "title": "Voice",
+          "text": "Responds when you call"
+        },
+        {
+          "key": "P",
+          "title": "Pain",
+          "text": "Responds only to pain"
+        },
+        {
+          "key": "U",
+          "title": "Unresponsive",
+          "text": "No response at all"
+        }
+      ],
+      "alert": "Do not pinch the person. Ask about diabetes. Low blood sugar can reduce alertness.",
+      "notes": [
+        "Read a response aloud and ask the class to identify its AVPU letter. How could you check for injuries while respecting privacy?",
+        "Demonstrate covering a manikin after examination. Do not provoke pain in practice."
+      ],
+      "review": "AVPU describes observed responsiveness. Do not pinch a classmate or patient. Leave painful stimuli and formal pupil examination to trained clinicians. Keep the person comfortably warm unless overheating is the problem.",
+      "references": [
+        "Resuscitation Council UK, ABCDE approach https://www.resus.org.uk/library/abcde-approach",
+        "Resuscitation Council UK 2025, first aid https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/first-aid-guidelines"
+      ],
+      "source": "D - Disability: Level of Consciousness AVPU:\nA Alert: Awake and talking normally\nV Voice: Opens eyes or responds when you call him\nP Pain: Moves only when you pinch his shoulder\nU Unresponsive: No response at all \nLook at the pupils: \nEqual or not? Reacting to light or not?\nLow blood sugar can also decrease consciousness, so ask if he is diabetic.\nE – Exposure\nLook at the whole body from head to toe, open the clothes if needed, but respect the victim's privacy. \nLook for: fractures, wounds, burns, swelling, deformity.\nAfter you finish, cover the victim with a blanket or jacket to keep him warm, even in summer. Victims get cold very fast.\n",
+      "supplementary": true
+    },
+    {
+      "number": 11,
+      "title": "The recovery position",
+      "objective": "Identify when to turn a person onto their side and how to monitor them.",
+      "layout": "steps",
+      "intro": "",
+      "items": [
+        {
+          "key": "01",
+          "title": "Position the arms",
+          "text": "With the person on their back, extend the near arm at 90°. Hold the back of the far hand against the near cheek."
+        },
+        {
+          "key": "02",
+          "title": "Bend the far knee",
+          "text": "Roll the person gently towards you, keeping the hand against the cheek."
+        },
+        {
+          "key": "03",
+          "title": "Keep the airway open",
+          "text": "Tilt the head back slightly so fluid can drain. Stay and watch breathing continuously. Recheck every minute."
+        }
+      ],
+      "alert": "Only for an unresponsive person breathing normally, without suspected trauma such as spinal injury or leg fracture.",
+      "notes": [
+        "Trace the arm, cheek and knee in the illustrations. Ask which change in breathing would prompt CPR.",
+        "Demonstrate on a manikin, keeping the airway open and watching the chest."
+      ],
+      "review": "Use the recovery position only for normal breathing without suspected trauma. Monitor continuously and reassess immediately for changes. The supplied every-minute check is a reminder.",
+      "references": [
+        "NHS, recovery position https://www.nhs.uk/conditions/first-aid/recovery-position/",
+        "Resuscitation Council UK 2025, first aid https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/first-aid-guidelines"
+      ],
+      "source": "Recovery Position in Detail:\nWhen? If unconscious, but breathing well, and NO spinal injury or leg fracture.\nHow? Lay him on his back the arm closest to you, extend it at 90 degrees \nThe other arm, place it on his cheek\nBend the far leg Roll him gently to his side, keep his head tilted back a little so vomit comes out and doesn't block the airway\nStay with him and check his breathing every minute\n",
+      "supplementary": true
+    },
+    {
+      "number": 12,
+      "title": "Adult basic life support",
+      "objective": "Assign emergency roles and start CPR promptly.",
+      "layout": "flow",
+      "intro": "",
+      "items": [
+        {
+          "key": "01",
+          "title": "Check the scene",
+          "text": "Make sure it is safe to approach."
+        },
+        {
+          "key": "02",
+          "title": "Check response",
+          "text": "Tap the shoulder. Ask loudly, “Are you okay? Can you hear me?”"
+        },
+        {
+          "key": "03",
+          "title": "Call for help",
+          "text": "If there is no response, send someone to call 123 and get an automated external defibrillator (AED)."
+        },
+        {
+          "key": "04",
+          "title": "Check breathing",
+          "text": "If absent or abnormal, begin cardiopulmonary resuscitation (CPR) immediately. Use the AED when it arrives."
+        }
+      ],
+      "alert": "",
+      "notes": [
+        "Give one person the caller role and another the AED role. What action must start while help is coming?",
+        "Rehearse the sequence aloud. Expand BLS as basic life support and CPR as cardiopulmonary resuscitation."
+      ],
+      "review": "Call promptly when a person is unresponsive. Delegate the call and AED retrieval while checking breathing. Assume arrest if breathing is absent or abnormal.",
+      "references": [
+        "AHA 2025, adult basic life support https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support",
+        "Egyptian emergency directory, ambulance service https://kfs.gov.eg/index.php/directory"
+      ],
+      "source": "CASE 02: CPR & Choking \nThe Heart of The Lecture Scenario: A 50-year-old man collapsed in the street, not responding, not breathing.\nAdult BLS Steps in Order: Check safety + Tap his shoulder and shout: \"Sir, are you okay? Can you hear me? \"No response + No normal breathing? Ask someone to call 123 and bring the AED, and you start immediately. Don't waste time. \n",
+      "quiz": {
+        "story": "A 50-year-old man collapses. The street is safe. He is unresponsive and only gasping.",
+        "question": "What should happen now?",
+        "choices": [
+          "Wait for a normal breath",
+          "Check a pulse for a minute",
+          "Send for help and start CPR"
+        ],
+        "correct": 2,
+        "explanation": "Gasping is abnormal. Send someone to call 123 and get the AED while you start compressions."
+      },
+      "supplementary": true
+    },
+    {
+      "number": 13,
+      "title": "Adult chest compressions",
+      "objective": "Demonstrate the hand position, rate, depth and release on a manikin.",
+      "layout": "metrics",
+      "intro": "Place the heel of one hand on the lower half of the breastbone. Stack the other hand on top and interlock your fingers.",
+      "items": [
+        {
+          "key": "100–120",
+          "title": "per minute",
+          "text": "Almost two compressions per second."
+        },
+        {
+          "key": "5–6 cm",
+          "title": "Depth",
+          "text": "Press straight down with straight arms."
+        },
+        {
+          "key": "Full",
+          "title": "Recoil",
+          "text": "Let the chest rise fully each time. Do not lean on it."
+        }
+      ],
+      "alert": "Keep pauses short. If you tire, have another rescuer take over.",
+      "notes": [
+        "Ask the group to locate the lower half of the breastbone. Demonstrate straight arms and full release on the manikin.",
+        "Use a feedback device if available. What happens when the rescuer leans between compressions?"
+      ],
+      "review": "Use the adult depth of 5-6 cm. Reserve the one-third depth guide for children and infants. The musical reference is a memory aid only.",
+      "references": [
+        "AHA 2025, adult basic life support https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support"
+      ],
+      "source": "Hand placement: In the middle of the chest, on the lower half of the breastbone. Place the heel of your hand, the other hand on top, interlock your fingers.\nCompressions:Rate: 100-120 compressions per minute, almost 2 per second. Sing Stayin' Alive in your head. \nDepth: 5-6 cm, about one-third of the chest depth.\nRecoil: Let the chest come back fully after each compression, don't stay pressing.\nDon't stop: Every second you stop decreases the chance of survival. If you get tired, let someone else continue. \n",
+      "supplementary": true
+    },
+    {
+      "number": 14,
+      "title": "Rescue breaths and the AED",
+      "objective": "Combine compressions, rescue breaths and safe AED use.",
+      "layout": "steps",
+      "intro": "",
+      "items": [
+        {
+          "key": "30:2",
+          "title": "If trained",
+          "text": "After 30 compressions, give 2 breaths. Give each over 1 second and watch for chest rise."
+        },
+        {
+          "key": "01",
+          "title": "Hands-only CPR",
+          "text": "If you cannot give breaths, keep giving chest compressions for an adult in cardiac arrest."
+        },
+        {
+          "key": "02",
+          "title": "Follow the AED",
+          "text": "Turn it on. Attach pads to the bare chest as shown on the device. Listen to its voice prompts."
+        }
+      ],
+      "alert": "Keep everyone clear during analysis and shock. Restart CPR immediately when prompted.",
+      "notes": [
+        "Point to each pad on a training torso. Who must be clear during rhythm analysis?",
+        "Rehearse saying “Clear” and immediately returning to compressions when the device prompts."
+      ],
+      "review": "Hands-only CPR can help after adult collapse. It cannot guarantee survival. AED prompts vary. Clear everyone for analysis and shock and restart CPR when prompted.",
+      "references": [
+        "AHA 2025, adult basic life support https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support",
+        "Red Cross, AED pad placement https://guidelines.redcross.org/guidelines-database/defibrillation/"
+      ],
+      "source": "Breaths: If you are trained: 30 compressions, then 2 breaths. Each breath for 1 second, watch the chest rise. If you are NOT trained, continue compressions only, Hands-Only. That is enough and will save his life.\nAED: As soon as it arrives, turn it on and listen to the voice instructions. It will tell you where to place the pads, and it will say \"Clear\" before the shock. Don't touch the victim during the shock. After the shock, continue CPR immediately.\n",
+      "supplementary": true
+    },
+    {
+      "number": 15,
+      "title": "CPR for children and infants",
+      "objective": "Compare age-specific compression depth, technique and ratios.",
+      "layout": "compare",
+      "intro": "In children and infants, compress about one third of the chest depth. Breaths are especially important because breathing problems often cause cardiac arrest.",
+      "items": [
+        {
+          "key": "Adult",
+          "title": "5–6 cm",
+          "text": "Two hands, one over the other."
+        },
+        {
+          "key": "Child",
+          "title": "About 5 cm",
+          "text": "From 1 year to puberty. Use one or two hands."
+        },
+        {
+          "key": "Infant",
+          "title": "About 4 cm",
+          "text": "Under 1 year. Use the heel of one hand or two thumbs with hands around the chest."
+        }
+      ],
+      "alert": "One trained rescuer uses 30:2. Two trained rescuers use 15:2 for children and infants.",
+      "notes": [
+        "Compare the manikin sizes and ask which technique changes with age. Demonstrate each hand position on the appropriate model.",
+        "Practise the two trained rescuer ratio. Discuss why breathing problems and drowning make rescue breaths important."
+      ],
+      "review": "AHA/AAP 2025 replaces infant two-finger CPR with the heel of one hand or two encircling thumbs. Use one or two hands for a child aged about 1 year to puberty. The original 1 to 8 years is not the current BLS boundary. The 15:2 ratio applies to two trained rescuers providing paediatric CPR.",
+      "references": [
+        "AHA and AAP 2025, paediatric basic life support https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/pediatric-basic-life-support",
+        "AHA 2025, adult basic life support https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support"
+      ],
+      "source": "CPR for Children and Infants \nThe Important Differences:\nChildren 1 to 8 years: Use one hand instead of two, depth 5 cm, about one-third of the chest.\nInfants under 1 year: Use two fingers only in the middle of the chest, depth 4 cm.\nCompression ratio: If you are alone: 30:2, if you are two rescuers: 15:2 for children.\nCause of cardiac arrest in children: Usually NOT the heart, usually choking or drowning or breathing problem, so breaths are very important for them.\n",
+      "supplementary": true
+    },
+    {
+      "number": 16,
+      "title": "Mild or severe choking?",
+      "objective": "Distinguish an effective cough from severe airway obstruction.",
+      "layout": "contrast",
+      "intro": "",
+      "items": [
+        {
+          "key": "01",
+          "title": "Mild choking",
+          "text": "They can speak or cough forcefully. Encourage coughing. Do not give back blows during an effective cough."
+        },
+        {
+          "key": "02",
+          "title": "Severe choking",
+          "text": "They cannot breathe, speak or cough effectively. They may clutch the throat or turn blue. Call 123 and act immediately."
+        }
+      ],
+      "alert": "",
+      "notes": [
+        "Ask a learner to describe the difference between an effective cough and a silent attempt to cough.",
+        "Role-play the spoken question only. Never simulate an obstruction with food."
+      ],
+      "review": "Judge the cough and ability to speak or breathe. Colour change may be late or difficult to see. Do not wait for it.",
+      "references": [
+        "AHA 2025, adult basic life support https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support"
+      ],
+      "source": "Choking in Detail: Mild Choking: Coughing hard, talking, face is red What to do? Encourage him to cough, say \"Cough hard, cough again\", do NOT hit his back while he is coughing. Severe Choking:Cannot cough, cannot talk, puts his hand on his neck - the universal choking sign, face turning blue \n",
+      "quiz": {
+        "story": "A diner holds his throat. He cannot speak or cough effectively.",
+        "question": "Which sign makes this severe?",
+        "choices": [
+          "An ineffective cough",
+          "A red face alone",
+          "A loud, strong cough"
+        ],
+        "correct": 0,
+        "explanation": "He cannot clear his airway effectively. Call 123 and begin care for severe choking."
+      },
+      "supplementary": true
+    },
+    {
+      "number": 17,
+      "title": "The Heimlich manoeuvre",
+      "objective": "Sequence back blows and abdominal thrusts in a responsive adult.",
+      "layout": "steps",
+      "intro": "",
+      "items": [
+        {
+          "key": "5",
+          "title": "Back blows",
+          "text": "Support the chest and lean them forward. Give up to 5 blows between the shoulder blades with the heel of your hand."
+        },
+        {
+          "key": "5",
+          "title": "Abdominal thrusts",
+          "text": "Stand behind them. Grasp your fist above the navel and below the ribs. Pull sharply inward and upward up to 5 times."
+        },
+        {
+          "key": "↻",
+          "title": "Repeat if needed",
+          "text": "Alternate until the object comes out or they become unresponsive. If unresponsive, start CPR."
+        }
+      ],
+      "alert": "Use chest thrusts in late pregnancy or if you cannot reach around the abdomen.",
+      "notes": [
+        "Have learners identify the order of the two techniques and when to stop. What changes in late pregnancy?",
+        "Use a choking trainer. Arrange medical assessment after abdominal or chest thrusts."
+      ],
+      "review": "AHA 2025 begins severe adult choking care with up to 5 back blows, then up to 5 abdominal thrusts. Stop when relieved. Use chest thrusts for late pregnancy or when the abdomen cannot be encircled. The chair example needs separate instructor approval. Do not practise thrusts on participants.",
+      "references": [
+        "AHA 2025, adult basic life support https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support",
+        "Resuscitation Council UK 2025, first aid https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/first-aid-guidelines"
+      ],
+      "source": "For a conscious person: Heimlich Manoeuvre: Stand behind him, one leg forward, one leg back to stabilize Wrap your arms around his waist Make a fist above the navel and below the rib cage The other hand over the fist Press inward and upward quickly and strongly, 5 times, until the object comes out or he becomes unconscious If alone: He can do it on himself using a chair, press his abdomen on the back of the chair.\nIf pregnant or very obese: Press on the chest, not the abdomen.\n",
+      "supplementary": true
+    },
+    {
+      "number": 18,
+      "title": "Infant choking",
+      "objective": "Respond to severe infant choking and recognise when to begin CPR.",
+      "layout": "steps",
+      "intro": "",
+      "items": [
+        {
+          "key": "01",
+          "title": "Support the head and jaw",
+          "text": "If the infant cannot cry, breathe or cough effectively, call 123. Hold them face down along your forearm, head lower than the chest."
+        },
+        {
+          "key": "02",
+          "title": "Alternate 5 and 5",
+          "text": "Give up to 5 back blows between the shoulder blades. Turn face up for up to 5 chest thrusts with the heel of one hand. Repeat if needed."
+        },
+        {
+          "key": "03",
+          "title": "If unresponsive",
+          "text": "Lay them on a firm surface and start CPR. Before breaths, remove only an object you can see."
+        }
+      ],
+      "alert": "Never give abdominal thrusts to an infant.",
+      "notes": [
+        "Point out the supported jaw and lower head position. Ask what to do if the infant stops responding.",
+        "Use only an infant manikin. Demonstrate turning it face up and locating the lower half of the breastbone."
+      ],
+      "review": "AHA/AAP 2025 recommends the heel of one hand for infant chest thrusts. The original two-finger technique and term “compressions” need revision for responsive choking. Use CPR if unresponsive.",
+      "references": [
+        "AHA and AAP 2025, paediatric basic life support https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/pediatric-basic-life-support",
+        "AHA 2025, adult basic life support https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support"
+      ],
+      "source": "If infant: Lay him on your arm face down, give 5 back blows between the shoulder blades, then flip him and give 5 chest compressions with two fingers. Never do Heimlich for infants.\nIf he becomes unconscious: Lay him down, call 123, start CPR, and before each breath, look in his mouth, if you see the object, remove it.\n",
+      "supplementary": true
+    },
+    {
+      "number": 19,
+      "title": "Manikin practice",
+      "objective": "Complete a timed turn and give specific feedback.",
+      "layout": "practice",
+      "intro": "",
+      "items": [
+        {
+          "key": "01",
+          "title": "Rescuer",
+          "text": "Practise adult compressions for two full minutes."
+        },
+        {
+          "key": "02",
+          "title": "Observer",
+          "text": "Check hand position, depth, rate and full recoil."
+        },
+        {
+          "key": "03",
+          "title": "Timekeeper",
+          "text": "Give feedback after the turn and rotate roles."
+        }
+      ],
+      "alert": "20-minute workshop. Use parallel stations so every student has a turn.",
+      "notes": [
+        "Assign a rescuer, observer and timekeeper to each station. Ask the observer to name one improvement after the turn.",
+        "Show the hand position once, then let the next learner repeat the skill."
+      ],
+      "review": "A 20-minute block fits at most ten uninterrupted two-minute turns per manikin before feedback. Plan parallel stations and allow time for changeovers.",
+      "references": [
+        "AHA 2025, adult basic life support https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support"
+      ],
+      "source": "Practical: 20 minutes training on the manikin, every student tries for 2 full minutes, and you correct the position, depth, and rate.\n"
+    },
+    {
+      "number": 20,
+      "title": "Bleeding and direct pressure",
+      "objective": "Recognise bleeding patterns and apply pressure safely.",
+      "layout": "bleed",
+      "intro": "Call 123 for severe bleeding. Wear gloves. Press firmly with clean gauze without lifting it to check. Add a second pad if needed. Bandage once bleeding stops.",
+      "items": [
+        {
+          "key": "Arterial",
+          "title": "Bright red",
+          "text": "Spurts with the pulse"
+        },
+        {
+          "key": "Venous",
+          "title": "Dark red",
+          "text": "Flows steadily"
+        },
+        {
+          "key": "Capillary",
+          "title": "Small dots",
+          "text": "Oozes slowly"
+        }
+      ],
+      "alert": "Leave embedded objects in place. Apply pressure around them and seek hospital care.",
+      "notes": [
+        "Ask which action comes first when blood is flowing rapidly. Practise firm pressure on a simulated wound.",
+        "Demonstrate how to support an embedded object without pressing on it."
+      ],
+      "review": "“50 Minutes1.” appears to merge the session length with a list marker. For severe bleeding call now and maintain firm pressure. The original 10 minutes is never a reason to wait or stop. Avoid routine elevation as a substitute. Confirm local teaching on tourniquets and wound packing for uncontrolled bleeding.",
+      "references": [
+        "Red Cross, life-threatening bleeding https://www.redcross.org/take-a-class/resources/learn-first-aid/bleeding-life-threatening-external",
+        "AHA and American Red Cross 2024, first aid https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines"
+      ],
+      "source": "CASE 03: Injuries - Bleeding, Shock, Burns, Fractures - 50 Minutes1. Bleeding – \nTypes: Arterial: Bright red, spurting with the pulse, this is the most dangerous \nVenous: Dark red, flowing quietly \nCapillary: Small dots, the lightest type \nManagement: Wear gloves Firm direct pressure with a clean cloth or gauze, for 10 minutes continuously, don't lift the cloth to check every minute\nElevate the injured limb above the level of the heart If blood soaks through the cloth, put another one on top, don't remove the first one Apply a pressure bandage \nIf there is a foreign object embedded: NEVER remove it, stabilize it with a bandage around it and go to the hospital\nIf bleeding doesn't stop, or the victim goes into shock, call 123\n",
+      "quiz": {
+        "story": "After a crash, a person’s arm is bleeding heavily. A bystander is calling 123.",
+        "question": "How should you control the bleeding?",
+        "choices": [
+          "Inspect it every minute",
+          "Maintain firm direct pressure",
+          "Wait for the ambulance"
+        ],
+        "correct": 1,
+        "explanation": "Use gloves and a clean dressing. Keep pressing without lifting the first pad to check."
+      },
+      "supplementary": true
+    },
+    {
+      "number": 21,
+      "title": "Nosebleed and shock",
+      "objective": "Choose the appropriate response to a nosebleed or signs of poor circulation.",
+      "layout": "contrast",
+      "intro": "",
+      "items": [
+        {
+          "key": "01",
+          "title": "Nosebleed",
+          "text": "Sit leaning forward. Pinch the soft part of the nose for 10–15 minutes. Breathe through the mouth. Never tilt back. Avoid blowing or picking for 24 hours."
+        },
+        {
+          "key": "02",
+          "title": "Shock",
+          "text": "Look for cold, pale, sweaty skin, a fast weak pulse, rapid breathing, thirst or dizziness. Call 123, control bleeding, lay them flat if tolerated and keep them warm. Give nothing by mouth."
+        }
+      ],
+      "alert": "Seek urgent care for persistent or heavy nosebleeds or after head injury.",
+      "notes": [
+        "Ask learners to point to the soft part of their own nose. Which signs suggest shock rather than an isolated nosebleed?",
+        "Demonstrate the forward lean. Discuss why blood loss changes the urgency.",
+        "Shock means inadequate blood flow to organs. Consider lifting the legs by about 30 cm only if there is no trauma, discomfort or trouble breathing."
+      ],
+      "review": "“1232.” appears to merge 123 with a list number. The Egyptian ambulance number is 123. NHS advice escalates bleeding that persists after 10-15 minutes of pressure, earlier than the source’s 20 minutes. Only consider raising legs if no trauma, pain or breathing distress.",
+      "references": [
+        "Egyptian emergency directory, ambulance service https://kfs.gov.eg/index.php/directory",
+        "NHS, nosebleed https://www.nhs.uk/conditions/nosebleed/",
+        "AHA and American Red Cross 2024, first aid https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines"
+      ],
+      "source": "Nosebleed: Sit and lean FORWARD, hold the soft part of the nose, not the bone\nPress for 10-15 minutes continuously, breathe from the mouth\nNever tilt the head back, the blood will go to the stomach and he will vomit\nAfter it stops, don't blow or pick the nose for 24 hours\nIf more than 20 minutes and doesn't stop, or after a severe head injury, go to the hospital\nShock: Happens when blood doesn't reach the organs well, due to bleeding, burns, or allergy \nSigns: Cold, pale, sweaty skin, fast and weak pulse, fast breathing, dizziness, thirst, may lose consciousness\nManagement: Lay him on his back and elevate his legs 30 cm, cover him, don't give food or drink, stop the bleeding, and call 1232. ",
+      "supplementary": true
+    },
+    {
+      "number": 22,
+      "title": "Burns by depth",
+      "objective": "Identify three burn depths from typical signs.",
+      "layout": "degrees",
+      "intro": "",
+      "items": [
+        {
+          "key": "01",
+          "title": "First degree",
+          "text": "Red, painful skin, as with sunburn. Cool under running water."
+        },
+        {
+          "key": "02",
+          "title": "Second degree",
+          "text": "Redness and painful blisters. Leave the blisters intact."
+        },
+        {
+          "key": "03",
+          "title": "Third degree",
+          "text": "White or charred skin may feel painless because of nerve damage. Call 123."
+        }
+      ],
+      "alert": "Pain alone cannot tell you how deep a burn is.",
+      "notes": [
+        "Ask which layer of the skin each model shows. Could the least painful example be the most serious?",
+        "Use the models as illustrations. Do not use pain or colour alone to judge severity."
+      ],
+      "review": "Pain varies with depth. Avoid ranking burns by pain. A deep burn can be painless. Do not apply moisturiser during immediate cooling.",
+      "references": [
+        "NHS, burns and scalds https://www.nhs.uk/conditions/burns-and-scalds/",
+        "AHA and American Red Cross 2024, first aid https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines"
+      ],
+      "source": "Burns \nDegrees: First degree: Redness and pain only, like sunburn. Put cool water and moisturizer. \nSecond degree: Redness + blisters. This is the most painful. Never pop the blisters.\nThird degree: Skin is white or charred and may be painless because nerves are burned. This is an emergency.\n",
+      "supplementary": true
+    },
+    {
+      "number": 23,
+      "title": "First aid for thermal burns",
+      "objective": "Cool and cover a thermal burn and recognise when hospital care is needed.",
+      "layout": "steps",
+      "intro": "Hospital care for large or deep burns, sensitive areas, joints, hands or feet, children and older adults. Chemical and electrical burns need urgent care.",
+      "items": [
+        {
+          "key": "01",
+          "title": "Stop the burning",
+          "text": "Move away from the heat if safe. If clothing catches fire, stop, drop and roll."
+        },
+        {
+          "key": "02",
+          "title": "Cool for 20 minutes",
+          "text": "Use cool running water. Keep the rest of the body warm. Remove rings and watches before swelling."
+        },
+        {
+          "key": "03",
+          "title": "Cover loosely",
+          "text": "Use a clean, non-stick dressing. Leave stuck clothing in place."
+        }
+      ],
+      "alert": "Never use ice, toothpaste, butter, flour, cotton wool or eggs.",
+      "notes": [
+        "Ask learners to choose a safe dressing and identify products to avoid. Which burns need hospital assessment?",
+        "Demonstrate cool running water and describe safe removal of jewellery before swelling."
+      ],
+      "review": "The source gives 10-20 minutes. The teaching slide uses 20 minutes of cool running water for a thermal burn. Avoid ice and keep unburned areas warm. Do not wrap a limb tightly in plastic or cover the face with plastic.",
+      "references": [
+        "NHS, burns and scalds https://www.nhs.uk/conditions/burns-and-scalds/",
+        "AHA and American Red Cross 2024, first aid https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines",
+        "Queen Victoria Hospital, burns first aid https://www.qvh.nhs.uk/our-services/plastic-surgery-and-burns/burns-first-aid-and-prevention/"
+      ],
+      "source": "Management of Any Burn: Remove the victim from the source of the burn, if clothes are on fire, wrap him in a blanket and roll him \nCool the burn under running lukewarm water, NOT ice cold, for 10-20 minutes\nRemove rings and watches before the area swells \nCover the burn with a clean non-sticky gauze, or clean plastic bag\nAbsolutely Forbidden: Ice, toothpaste, butter, flour, cotton, eggs\nGo to the hospital if: Burn on face, hand, foot, joints, genitals, large burn, electrical burn, chemical burn, child or elderly\n",
+      "supplementary": true
+    },
+    {
+      "number": 24,
+      "title": "Chemical and electrical burns",
+      "objective": "Choose a safe first action for two hazardous exposures.",
+      "layout": "contrast",
+      "intro": "",
+      "items": [
+        {
+          "key": "01",
+          "title": "Chemical exposure",
+          "text": "Protect yourself. Remove contaminated clothing and brush off dry chemicals. For most chemicals, rinse with plenty of running water. Follow specialist advice on duration."
+        },
+        {
+          "key": "02",
+          "title": "Electric shock",
+          "text": "Stay clear until the power is off. Isolate the supply only if safe. Cardiac arrest can occur without an obvious external burn."
+        }
+      ],
+      "alert": "Call 123. Both types need urgent medical assessment.",
+      "notes": [
+        "Compare the hazards before touching the person. Who can safely isolate the electricity?",
+        "Explain why a small external mark does not rule out serious internal injury."
+      ],
+      "review": "Chemical exposure may require longer irrigation than 20 minutes. NHS guidance advises about one hour for typical chemical burns. Protect the rescuer, brush away dry powder first and follow substance-specific directions. Disconnect electricity only if safe.",
+      "references": [
+        "NHS, chemical burns https://www.nhs.uk/conditions/acid-and-chemical-burns/",
+        "NHS Wales, first aid https://111.wales.nhs.uk/encyclopaedia/f/article/firstaid/",
+        "AHA and American Red Cross 2024, first aid https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines"
+      ],
+      "source": "Chemical Burn: Wash with a lot of water for 20 minutes, remove contaminated clothes.\nElectrical Burn: Don't touch the victim if he is still connected to electricity, turn off the electricity first, call 123, because there may be cardiac arrest inside even if there is no burn outside.\n",
+      "supplementary": true
+    },
+    {
+      "number": 25,
+      "title": "Fractures, dislocations and sprains",
+      "objective": "Identify the tissue involved and support the injury safely.",
+      "layout": "degrees",
+      "intro": "Severe pain, swelling, bruising, deformity or inability to move may indicate a serious injury.",
+      "items": [
+        {
+          "key": "01",
+          "title": "Fracture",
+          "text": "A bone breaks."
+        },
+        {
+          "key": "02",
+          "title": "Dislocation",
+          "text": "A joint moves out of place."
+        },
+        {
+          "key": "03",
+          "title": "Sprain",
+          "text": "A ligament stretches or tears."
+        }
+      ],
+      "alert": "Support the limb as found. Never straighten it. Cover open wounds with clean gauze. Leave exposed bone untouched and call 123.",
+      "notes": [
+        "Ask which tissue is affected in each picture. How can the arm be supported without trying to realign it?",
+        "Demonstrate padded support on a model. Never push exposed bone back in.",
+        "A trained provider may support the injured limb with padding or a splint. Avoid tight wrapping. For a closed injury a wrapped cold pack may be used for 15 minutes."
+      ],
+      "review": "Keep the injury supported in the position found. Limit splinting to trained providers when needed. Avoid manipulation and pressure on exposed bone. A sprain can include a ligament tear.",
+      "references": [
+        "AHA and American Red Cross 2024, first aid https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines",
+        "NHS Wales, first aid https://111.wales.nhs.uk/encyclopaedia/f/article/firstaid/"
+      ],
+      "source": "Fractures, Dislocations, Sprains: Difference: Fracture: The bone is broken Dislocation: The joint is out of place Sprain: The ligaments are stretched Signs: Severe pain, swelling, obvious deformity, cannot move the limb, bruise\nManagement: Stabilize the limb as you found it, NEVER try to put it back in place\nMake a splint from anything: wood, magazine, pillow, and fix it with a bandage, but don't press too hard\nIf there is an open wound, cover it with clean gauze first\nPut ice in a cloth on the area for 15 minutes\nElevate the limb if you can\nIf it is an open fracture and the bone is out, don't touch it, cover it and call 123\n",
+      "supplementary": true
+    },
+    {
+      "number": 26,
+      "title": "Sprains and spinal injury",
+      "objective": "Distinguish simple sprain care from spinal precautions.",
+      "layout": "avpu",
+      "intro": "Suspect spinal injury after a crash or fall from height, or with neck or back pain or numbness.",
+      "items": [
+        {
+          "key": "R",
+          "title": "Rest",
+          "text": "Rest the injured limb."
+        },
+        {
+          "key": "I",
+          "title": "Ice",
+          "text": "Wrap ice in cloth. Apply for 15 minutes every 2 hours."
+        },
+        {
+          "key": "C",
+          "title": "Compression",
+          "text": "Use a snug elastic bandage. Avoid excessive pressure."
+        },
+        {
+          "key": "E",
+          "title": "Elevation",
+          "text": "Raise the limb."
+        }
+      ],
+      "alert": "For suspected spinal injury, call 123. Keep the head still. Move only for immediate danger, airway care or CPR.",
+      "notes": [
+        "Ask a learner to expand RICE and demonstrate wrapping a model ankle. How would a fall from height change your response?",
+        "Discuss why keeping the airway open can take priority over avoiding movement."
+      ],
+      "review": "The RICE timings are from the course. Use a wrapped cold pack. Suspected spinal injury requires minimal movement, with exceptions for danger, airway management or CPR.",
+      "references": [
+        "NHS, sprains and strains https://www.nhs.uk/conditions/sprains-and-strains/",
+        "Resuscitation Council UK 2025, first aid https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/first-aid-guidelines"
+      ],
+      "source": "RICE for Sprains: R Rest: Rest I Ice: Ice 15 minutes every 2 hours \nC Compression: Elastic bandage, not too tight\nE Elevation: Elevate the limb\nSpinal Injury: If car accident or fall from height, or he complains of neck or back pain, or feels numbness: DO NOT move him at all, hold his head with your hands, call 123, unless his life is in danger like fire.\n",
+      "supplementary": true
+    },
+    {
+      "number": 27,
+      "title": "Fainting and blood sugar",
+      "objective": "Decide whether it is safe to give oral sugar.",
+      "layout": "steps",
+      "intro": "",
+      "items": [
+        {
+          "key": "01",
+          "title": "Fainting",
+          "text": "Lay them flat. If uninjured, raise the legs 30 cm. Call 123 for injury, breathing trouble or failure to wake within 1 minute. Act immediately for abnormal breathing."
+        },
+        {
+          "key": "02",
+          "title": "Low blood sugar / Hypoglycemia",
+          "text": "Shaking, sweating, hunger or confusion. If alert and able to swallow, give 15–20 g of fast sugar. Recheck in 15 minutes. Repeat if still low."
+        },
+        {
+          "key": "03",
+          "title": "High blood sugar / Hyperglycemia",
+          "text": "Thirst and frequent urination can develop gradually. Fruity breath or rapid breathing needs urgent care. Do not give insulin yourself."
+        }
+      ],
+      "alert": "Unresponsive? Give nothing by mouth. Call 123 and check breathing.",
+      "notes": [
+        "Ask learners to identify the warning signs in the student. How would they confirm that oral glucose is safe?",
+        "Compare labelled carbohydrate portions. A person who cannot swallow safely needs emergency help.",
+        "Faintness may follow prolonged standing, heat, fear or pain. Look for sweating, dizziness, pallor, nausea and blurred vision. Loosen tight clothing. Help the person sit before standing after recovery."
+      ],
+      "review": "Fainting involves a temporary fall in brain blood flow. Check breathing immediately. Never wait one minute to respond to abnormal breathing. A cup, spoon and sugar cube vary in size. Use a labelled 15-20 g portion only when swallowing is safe. Severe symptoms or failure to improve need urgent help. The supplied “2. Blood Sugar” is a list marker.",
+      "references": [
+        "NHS, fainting https://www.nhs.uk/symptoms/fainting/",
+        "NIDDK, low blood glucose https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/low-blood-glucose-hypoglycemia",
+        "NHS, diabetic ketoacidosis https://www.nhs.uk/conditions/diabetic-ketoacidosis/",
+        "Resuscitation Council UK 2025, first aid https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/first-aid-guidelines"
+      ],
+      "source": "CASE 04: Medical Emergencies \nFainting: Cause: \nTemporary lack of oxygen to the brain, due to standing long, heat, fear, pain\nSigns before: Dizziness, sweating, nausea, blurred vision, pale face\nManagement: Lay him on his back, elevate his legs 30 cm, loosen tight clothes, ventilate the area. If he wakes up, let him sit for a while before standing.\nIf he doesn't wake up in 1 minute, or breathing with difficulty, or got injured while falling, call 123.\n2. Blood Sugar: Low Blood Sugar - Hypoglycemia - The Most Dangerous and Fastest: Signs: Cold sweat, shaking, extreme hunger, irritability, blurred vision, may act like he is drunk \nIf conscious: Give him 15-20 g of fast sugar: a cup of juice, 3 spoons of sugar in water, or 4 sugar cubes. Check after 15 minutes, if still low, give again.\nIf unconscious: NEVER put anything in his mouth at all, you will choke him. Put him in Recovery Position and call 123.\nHigh Blood Sugar: Comes gradually, extreme thirst, frequent urination, fruity breath smell, fast breathing. He needs hospital, don't give him insulin by yourself. \n",
+      "quiz": {
+        "story": "A student with diabetes is sweating and shaking. She is hungry and her glucose is low.",
+        "question": "When is oral sugar safe?",
+        "choices": [
+          "When she is unconscious",
+          "Whenever she sweats",
+          "When alert and able to swallow"
+        ],
+        "correct": 2,
+        "explanation": "Give 15–20 g of fast sugar only if she can swallow safely. Recheck after 15 minutes. Never give anything by mouth to an unconscious person."
+      },
+      "supplementary": true
+    },
+    {
+      "number": 28,
+      "title": "Seizures",
+      "objective": "Protect a person during a seizure and recognise emergency triggers.",
+      "layout": "steps",
+      "intro": "",
+      "items": [
+        {
+          "key": "01",
+          "title": "Clear the area and start timing",
+          "text": "Move hazards away. Place something soft under the head."
+        },
+        {
+          "key": "02",
+          "title": "Keep the person safe",
+          "text": "Do not restrain them, splash water or put anything in their mouth."
+        },
+        {
+          "key": "03",
+          "title": "After the seizure",
+          "text": "Check breathing. If breathing normally and safe to move, turn them onto their side. Stay and reassure them as they wake."
+        }
+      ],
+      "alert": "Call 123 if over 5 minutes, repeated, first seizure, injury, pregnancy, diabetes, breathing trouble or difficulty waking.",
+      "notes": [
+        "Ask a learner to time a mock event while another clears the area. What would you tell the dispatcher?",
+        "Demonstrate cushioning the head without restraint. Reassure the person during recovery."
+      ],
+      "review": "Check breathing after the seizure. Use the recovery position only if appropriate. Seek emergency help for breathing or waking difficulties as well as the listed triggers.",
+      "references": [
+        "CDC, seizure first aid https://www.cdc.gov/epilepsy/first-aid-for-seizures/",
+        "AHA and American Red Cross 2024, first aid https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines"
+      ],
+      "source": "Seizures: What to do?\nClear the area around him, remove anything he might hit\nPut something soft under his head\nTime it with a watch\nForbidden: Hold him, put a spoon in his mouth, put your hand in his mouth, splash water on him\nAfter the seizure: He will be sleepy and confused, put him in Recovery Position, and reassure him.\nCall 123 if: More than 5 minutes, another seizure right after, first time seizure, injured, or pregnant, or diabetic.\n",
+      "supplementary": true
+    },
+    {
+      "number": 29,
+      "title": "Heart attack and stroke",
+      "objective": "Recognise heart attack symptoms and act on any FAST sign.",
+      "layout": "fast",
+      "intro": "Chest pressure spreading to the arm, jaw or back, cold sweat, nausea or breathlessness may signal a heart attack. Call 123. Have them sit and rest. If unresponsive and breathing abnormally, start CPR.",
+      "items": [
+        {
+          "key": "F",
+          "title": "Face",
+          "text": "Does one side droop?"
+        },
+        {
+          "key": "A",
+          "title": "Arms",
+          "text": "Does one arm drift down?"
+        },
+        {
+          "key": "S",
+          "title": "Speech",
+          "text": "Is speech slurred?"
+        },
+        {
+          "key": "T",
+          "title": "Time",
+          "text": "Call 123 immediately."
+        }
+      ],
+      "alert": "Suspected stroke? Give no food, drink or aspirin.",
+      "notes": [
+        "Ask learners to show a smile and raise both arms. Which single sign warrants calling 123?",
+        "Compare a heart attack with a stroke and ask why aspirin should not be offered for suspected stroke.",
+        "Heart attack can occur without chest pain. Keep the person at rest. Help with aspirin only under their own clinician’s plan and dispatcher guidance when safe to swallow."
+      ],
+      "review": "Do not generalise the aspirin instruction. Use only the person’s own clinician-directed plan with dispatcher guidance if alert and safe to swallow. Never give aspirin for suspected stroke. Chest pain can be absent in anyone.",
+      "references": [
+        "American Heart Association, stroke warning signs https://professional.heart.org/-/media/Stroke-Files/AIS-Patient-Resources/Things-you-should-know-Your-Risk-for-Stroke-and-How-to-Be-Prepared.pdf",
+        "AHA and American Red Cross 2024, first aid https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines",
+        "Resuscitation Council UK 2025, first aid https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/first-aid-guidelines"
+      ],
+      "source": "Heart Attack: Signs: Pressing pain in the middle of the chest, radiating to the left arm or jaw or back, cold sweat, shortness of breath, nausea. It may come without pain in diabetics and women.\nManagement: Let him sit and rest, never let him walk, loosen his clothes, call 123 immediately, if he takes aspirin and his doctor told him to take it during an attack, help him take it. If his heart stops, start CPR.\nStroke - FAST:\nF Face: Is his face drooping on one side?\nA Arm: Does his arm fall when he raises both?\nS Speech: Is his speech slurred?\nT Time: Time is critical, call 123 immediately, every minute matters. Never give him food, drink, or aspirin. \n",
+      "quiz": {
+        "story": "An older man suddenly develops a one-sided facial droop and slurred speech.",
+        "question": "What should you do?",
+        "choices": [
+          "Call 123 immediately",
+          "Offer aspirin",
+          "Wait to see if it passes"
+        ],
+        "correct": 0,
+        "explanation": "These are FAST warning signs. Time matters. Give no food, drink or aspirin for suspected stroke."
+      },
+      "supplementary": true
+    },
+    {
+      "number": 30,
+      "title": "Allergy, heat illness and poisoning",
+      "objective": "Identify the emergency and choose the immediate action.",
+      "layout": "final",
+      "intro": "",
+      "items": [
+        {
+          "key": "01",
+          "title": "Anaphylaxis",
+          "text": "Swollen lips, rash or breathing trouble. Call 123. Help use an EpiPen in the outer thigh. Lay them down or let them sit if breathing is difficult."
+        },
+        {
+          "key": "02",
+          "title": "Heat exhaustion",
+          "text": "Sweating, dizziness, nausea and cool skin. Move to shade, lay them down and raise the legs. Give water only if alert and able to swallow."
+        },
+        {
+          "key": "03",
+          "title": "Heat stroke",
+          "text": "Very hot, confused or unconscious, with or without sweat. Call 123. Cool rapidly with water and fans. Give nothing by mouth."
+        },
+        {
+          "key": "04",
+          "title": "Poisoning",
+          "text": "Call a poison centre or 123. Never induce vomiting. Keep the packaging. For inhaled gas, reach fresh air only if safe. Stay out of contaminated areas."
+        }
+      ],
+      "alert": "You are the difference between life and death.",
+      "notes": [
+        "Ask which hot patient needs immediate cooling and an ambulance. Could that person still be sweating?",
+        "Use a trainer pen to demonstrate the outer thigh. Close by asking each learner to name one action they can take today."
+      ],
+      "review": "Heat stroke can occur with heavy sweating. Altered mental status is a major warning sign. Call and cool immediately. Give nothing by mouth in heat stroke. Help with epinephrine promptly for anaphylaxis. Avoid standing or walking. Never enter a gas-filled area. Confirm any local poison centre contacts before adding a number.",
+      "references": [
+        "Resuscitation Council UK 2025, first aid https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/first-aid-guidelines",
+        "CDC, heat-related illnesses https://www.cdc.gov/extreme-heat/media/pdf/Heat_Related_Illness.pdf",
+        "NHS Wales, first aid https://111.wales.nhs.uk/encyclopaedia/f/article/firstaid/"
+      ],
+      "source": "Severe Allergy - Anaphylaxis:\nSigns: Swelling of face and lips, difficulty breathing, rash all over the body, dizziness, drop in blood pressure\nManagement: Call 123 immediately, if he has an EpiPen, help him use it in the thigh muscle, lay him down and elevate his legs, if breathing is difficult let him sit.\n Heat Stroke & Heat Exhaustion: Heat exhaustion: Heavy sweating, dizziness, nausea, cold skin. Move him to a cool place, lay him down and elevate his legs, give him water if conscious. \nHeat stroke: Hot, dry skin and no sweat, high temperature, may lose consciousness. This is an emergency, cool him with water and fans, call 123, never give water if unconscious.\nPoisoning: If he swallowed something: Don't make him vomit, call Poison Centre or 123, keep the medicine box with you.\nIf he inhaled gas: Move him to fresh air, don't enter a place with gas without protection.\n\n",
+      "supplementary": true
+    }
+  ]
+}

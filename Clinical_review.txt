@@ -1,0 +1,155 @@
+SOURCE VERIFICATION REQUIRED
+First aid training in Egypt  /  Instructor review
+
+The original English source is in slides.json and in each topic’s source panel. Confirm all changes against your local training protocol before teaching. Reference URLs are optional reading only.
+
+01   FIRST AID: YOU ARE THE FIRST RESPONDER
+Confirm the presenter’s preferred name and academic title before delivery.
+Egyptian emergency directory, ambulance service https://kfs.gov.eg/index.php/directory
+
+02   Why are we here?
+The 4-6 minutes claim is too precise as a threshold for brain injury. The 10-15 minutes ambulance estimate for Egypt and the 80% home-arrest claim lack a dated, local denominator. Keep them out of teaching until verified. Begin emergency action immediately.
+Egyptian emergency directory, ambulance service https://kfs.gov.eg/index.php/directory
+AHA 2025, adult basic life support https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support
+
+04   The five golden rules
+The reassurance quotation lacks a closing mark. Call 123 early, use a speakerphone or delegate, and start lifesaving care without delay.
+Egyptian emergency directory, ambulance service https://kfs.gov.eg/index.php/directory
+AHA and American Red Cross 2024, first aid https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines
+
+05   Scene safety
+Treat the 10 seconds as a teaching exercise, never a required wait. Use gloves or a suitable barrier. A makeshift bag may leak.
+Resuscitation Council UK 2025, first aid https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/first-aid-guidelines
+Red Cross, life-threatening bleeding https://www.redcross.org/take-a-class/resources/learn-first-aid/bleeding-life-threatening-external
+
+06   The ABCDE primary survey
+ABCDE is a structured survey. Address immediate threats as found. Do not complete a survey before starting CPR or controlling catastrophic bleeding.
+Resuscitation Council UK 2025, first aid https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/first-aid-guidelines
+Resuscitation Council UK, ABCDE approach https://www.resus.org.uk/library/abcde-approach
+AHA 2025, adult basic life support https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support
+
+07   Airway
+“Jaw Thrust only” could prevent opening the airway if the first attempt fails. This is a trained technique. Avoid unnecessary neck movement. The airway takes priority. Remove only a visible, reachable obstruction.
+AHA 2025, adult basic life support https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support
+Resuscitation Council UK 2025, first aid https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/first-aid-guidelines
+
+08   Breathing
+“Exactly 10 seconds” becomes up to 10 seconds. Gasping in an unresponsive person counts as abnormal breathing. The adult resting rate is background information.
+London Ambulance Service, breathing check https://www.londonambulance.nhs.uk/getting-involved/become-a-london-lifesaver/remember-these-steps-to-learn-how-to-save-a-life/
+AHA 2025, adult basic life support https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support
+Resuscitation Council UK, ABCDE approach https://www.resus.org.uk/library/abcde-approach
+
+09   Circulation
+A lay rescuer should never delay CPR to feel for a carotid pulse. The 10-second maximum is for healthcare professionals. Avoid absolute claims ranking threats by speed.
+AHA 2025, adult basic life support https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support
+Red Cross, life-threatening bleeding https://www.redcross.org/take-a-class/resources/learn-first-aid/bleeding-life-threatening-external
+AHA and American Red Cross 2024, first aid https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines
+
+10   Disability and exposure
+AVPU describes observed responsiveness. Do not pinch a classmate or patient. Leave painful stimuli and formal pupil examination to trained clinicians. Keep the person comfortably warm unless overheating is the problem.
+Resuscitation Council UK, ABCDE approach https://www.resus.org.uk/library/abcde-approach
+Resuscitation Council UK 2025, first aid https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/first-aid-guidelines
+
+11   The recovery position
+Use the recovery position only for normal breathing without suspected trauma. Monitor continuously and reassess immediately for changes. The supplied every-minute check is a reminder.
+NHS, recovery position https://www.nhs.uk/conditions/first-aid/recovery-position/
+Resuscitation Council UK 2025, first aid https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/first-aid-guidelines
+
+12   Adult basic life support
+Call promptly when a person is unresponsive. Delegate the call and AED retrieval while checking breathing. Assume arrest if breathing is absent or abnormal.
+AHA 2025, adult basic life support https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support
+Egyptian emergency directory, ambulance service https://kfs.gov.eg/index.php/directory
+
+13   Adult chest compressions
+Use the adult depth of 5-6 cm. Reserve the one-third depth guide for children and infants. The musical reference is a memory aid only.
+AHA 2025, adult basic life support https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support
+
+14   Rescue breaths and the AED
+Hands-only CPR can help after adult collapse. It cannot guarantee survival. AED prompts vary. Clear everyone for analysis and shock and restart CPR when prompted.
+AHA 2025, adult basic life support https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support
+Red Cross, AED pad placement https://guidelines.redcross.org/guidelines-database/defibrillation/
+
+15   CPR for children and infants
+AHA/AAP 2025 replaces infant two-finger CPR with the heel of one hand or two encircling thumbs. Use one or two hands for a child aged about 1 year to puberty. The original 1 to 8 years is not the current BLS boundary. The 15:2 ratio applies to two trained rescuers providing paediatric CPR.
+AHA and AAP 2025, paediatric basic life support https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/pediatric-basic-life-support
+AHA 2025, adult basic life support https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support
+
+16   Mild or severe choking?
+Judge the cough and ability to speak or breathe. Colour change may be late or difficult to see. Do not wait for it.
+AHA 2025, adult basic life support https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support
+
+17   The Heimlich manoeuvre
+AHA 2025 begins severe adult choking care with up to 5 back blows, then up to 5 abdominal thrusts. Stop when relieved. Use chest thrusts for late pregnancy or when the abdomen cannot be encircled. The chair example needs separate instructor approval. Do not practise thrusts on participants.
+AHA 2025, adult basic life support https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support
+Resuscitation Council UK 2025, first aid https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/first-aid-guidelines
+
+18   Infant choking
+AHA/AAP 2025 recommends the heel of one hand for infant chest thrusts. The original two-finger technique and term “compressions” need revision for responsive choking. Use CPR if unresponsive.
+AHA and AAP 2025, paediatric basic life support https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/pediatric-basic-life-support
+AHA 2025, adult basic life support https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support
+
+19   Manikin practice
+A 20-minute block fits at most ten uninterrupted two-minute turns per manikin before feedback. Plan parallel stations and allow time for changeovers.
+AHA 2025, adult basic life support https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support
+
+20   Bleeding and direct pressure
+“50 Minutes1.” appears to merge the session length with a list marker. For severe bleeding call now and maintain firm pressure. The original 10 minutes is never a reason to wait or stop. Avoid routine elevation as a substitute. Confirm local teaching on tourniquets and wound packing for uncontrolled bleeding.
+Red Cross, life-threatening bleeding https://www.redcross.org/take-a-class/resources/learn-first-aid/bleeding-life-threatening-external
+AHA and American Red Cross 2024, first aid https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines
+
+21   Nosebleed and shock
+“1232.” appears to merge 123 with a list number. The Egyptian ambulance number is 123. NHS advice escalates bleeding that persists after 10-15 minutes of pressure, earlier than the source’s 20 minutes. Only consider raising legs if no trauma, pain or breathing distress.
+Egyptian emergency directory, ambulance service https://kfs.gov.eg/index.php/directory
+NHS, nosebleed https://www.nhs.uk/conditions/nosebleed/
+AHA and American Red Cross 2024, first aid https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines
+
+22   Burns by depth
+Pain varies with depth. Avoid ranking burns by pain. A deep burn can be painless. Do not apply moisturiser during immediate cooling.
+NHS, burns and scalds https://www.nhs.uk/conditions/burns-and-scalds/
+AHA and American Red Cross 2024, first aid https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines
+
+23   First aid for thermal burns
+The source gives 10-20 minutes. The teaching slide uses 20 minutes of cool running water for a thermal burn. Avoid ice and keep unburned areas warm. Do not wrap a limb tightly in plastic or cover the face with plastic.
+NHS, burns and scalds https://www.nhs.uk/conditions/burns-and-scalds/
+AHA and American Red Cross 2024, first aid https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines
+Queen Victoria Hospital, burns first aid https://www.qvh.nhs.uk/our-services/plastic-surgery-and-burns/burns-first-aid-and-prevention/
+
+24   Chemical and electrical burns
+Chemical exposure may require longer irrigation than 20 minutes. NHS guidance advises about one hour for typical chemical burns. Protect the rescuer, brush away dry powder first and follow substance-specific directions. Disconnect electricity only if safe.
+NHS, chemical burns https://www.nhs.uk/conditions/acid-and-chemical-burns/
+NHS Wales, first aid https://111.wales.nhs.uk/encyclopaedia/f/article/firstaid/
+AHA and American Red Cross 2024, first aid https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines
+
+25   Fractures, dislocations and sprains
+Keep the injury supported in the position found. Limit splinting to trained providers when needed. Avoid manipulation and pressure on exposed bone. A sprain can include a ligament tear.
+AHA and American Red Cross 2024, first aid https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines
+NHS Wales, first aid https://111.wales.nhs.uk/encyclopaedia/f/article/firstaid/
+
+26   Sprains and spinal injury
+The RICE timings are from the course. Use a wrapped cold pack. Suspected spinal injury requires minimal movement, with exceptions for danger, airway management or CPR.
+NHS, sprains and strains https://www.nhs.uk/conditions/sprains-and-strains/
+Resuscitation Council UK 2025, first aid https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/first-aid-guidelines
+
+27   Fainting and blood sugar
+Fainting involves a temporary fall in brain blood flow. Check breathing immediately. Never wait one minute to respond to abnormal breathing. A cup, spoon and sugar cube vary in size. Use a labelled 15-20 g portion only when swallowing is safe. Severe symptoms or failure to improve need urgent help. The supplied “2. Blood Sugar” is a list marker.
+NHS, fainting https://www.nhs.uk/symptoms/fainting/
+NIDDK, low blood glucose https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/low-blood-glucose-hypoglycemia
+NHS, diabetic ketoacidosis https://www.nhs.uk/conditions/diabetic-ketoacidosis/
+Resuscitation Council UK 2025, first aid https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/first-aid-guidelines
+
+28   Seizures
+Check breathing after the seizure. Use the recovery position only if appropriate. Seek emergency help for breathing or waking difficulties as well as the listed triggers.
+CDC, seizure first aid https://www.cdc.gov/epilepsy/first-aid-for-seizures/
+AHA and American Red Cross 2024, first aid https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines
+
+29   Heart attack and stroke
+Do not generalise the aspirin instruction. Use only the person’s own clinician-directed plan with dispatcher guidance if alert and safe to swallow. Never give aspirin for suspected stroke. Chest pain can be absent in anyone.
+American Heart Association, stroke warning signs https://professional.heart.org/-/media/Stroke-Files/AIS-Patient-Resources/Things-you-should-know-Your-Risk-for-Stroke-and-How-to-Be-Prepared.pdf
+AHA and American Red Cross 2024, first aid https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines
+Resuscitation Council UK 2025, first aid https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/first-aid-guidelines
+
+30   Allergy, heat illness and poisoning
+Heat stroke can occur with heavy sweating. Altered mental status is a major warning sign. Call and cool immediately. Give nothing by mouth in heat stroke. Help with epinephrine promptly for anaphylaxis. Avoid standing or walking. Never enter a gas-filled area. Confirm any local poison centre contacts before adding a number.
+Resuscitation Council UK 2025, first aid https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/first-aid-guidelines
+CDC, heat-related illnesses https://www.cdc.gov/extreme-heat/media/pdf/Heat_Related_Illness.pdf
+NHS Wales, first aid https://111.wales.nhs.uk/encyclopaedia/f/article/firstaid/
