@@ -141,7 +141,7 @@ function html(d){
  const n=d.number,sec=section(n);
  if(n===1){
  const words=d.title.split(' ');
- return '<div class="hero"><div class="eyebrow" data-enter>'+esc(words.slice(0,2).join(' '))+'</div><h1><span data-enter>'+esc(words.slice(2,5).join(' '))+'</span> <span data-enter class="ink">'+esc(words[5])+'</span> <span data-enter class="ink">'+esc(words[6])+'</span></h1><div class="byline" data-enter><b>'+esc(course.presenter)+'</b><small>'+esc(course.role)+'</small></div></div>'+mediaMarkup(1);
+ return '<div class="hero"><div class="eyebrow" data-enter>'+esc(words.slice(0,2).join(' '))+'</div><h1><span data-enter>'+esc(words.slice(2,5).join(' '))+'</span> <span data-enter class="ink">'+esc(words[5])+'</span> <span data-enter class="ink">'+esc(words[6])+'</span></h1><div class="byline" data-enter><b>'+esc(course.presenter)+'</b><small>'+esc(course.role)+'</small>'+(course.preparedBy?'<div class="prepared"><b>'+esc(course.preparedBy)+'</b>'+(course.preparedRole?'<small>'+esc(course.preparedRole)+'</small>':'')+'</div>':'')+'</div></div>'+mediaMarkup(1);
  }
  const survey=['A','B','C','D'][n-7];
  const cap=(sec.start===1?'Introduction':sec.label+' &nbsp; / &nbsp; '+esc(sec.title));
@@ -395,7 +395,7 @@ function sourcePanel(){
  openPanel('sourceview','Source  /  '+two(page)+'   '+d.title,(prevPanel?btn('back','Back','left'):'')+
  (d.review?'<div class="verification"><b>SOURCE VERIFICATION REQUIRED</b>'+esc(d.review)+'</div>':'')+
  (d.supplementary?'<h3>Supplementary clinical guidance</h3><p>The teaching slide includes safety qualifications from the references below. The source text is preserved here for comparison.</p>':'')+
- (d.source?'<h3>Original course text for review</h3><pre>'+esc(d.source)+'</pre>':'<p>'+esc(course.presenter)+'<br>'+esc(course.role)+'</p>')+
+ (d.source?'<h3>Original course text for review</h3><pre>'+esc(d.source)+'</pre>':'<p><b>'+esc(course.presenter)+'</b><br>'+esc(course.role)+(course.preparedBy?'<br><br><b>'+esc(course.preparedBy)+'</b><br>'+esc(course.preparedRole||''):'')+'</p>')+
  '<h3>Supplementary references</h3><p class="references">'+d.references.map(esc).join('\n\n')+'</p>');
 }
 function quiz(){

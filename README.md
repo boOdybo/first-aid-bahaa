@@ -1,6 +1,6 @@
 # FIRST AID: YOU ARE THE FIRST RESPONDER
 
-Interactive 30-slide medical training presentation prepared for **Dr Dina Abdelnaby** (Assistant Lecturer, Family Medicine).
+Interactive 30-slide medical training presentation for **Dr. Hanan H. Alrazzuqi** (Head of ER Department, Farwaniya Hospital) — Prepared by **Dr. Bahaa Ahmed Hussien** (ER Physician).
 
 ## Live Web Hosting (GitHub Pages)
 This repository is ready for static hosting on **GitHub Pages** (all 28 slide images are included in `media/images/`, with no video placeholders or external dependencies):

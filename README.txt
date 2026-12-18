@@ -1,5 +1,6 @@
 FIRST AID: YOU ARE THE FIRST RESPONDER
-Dr Dina Abdelnaby  |  Assistant Lecturer, Family Medicine
+Dr. Hanan H. Alrazzuqi  |  Head of ER Department, Farwaniya Hospital
+Prepared by: Dr. Bahaa Ahmed Hussien  |  ER Physician
 
 Before class
 ------------
